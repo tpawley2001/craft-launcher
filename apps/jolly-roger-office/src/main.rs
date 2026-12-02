@@ -8,6 +8,7 @@
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 
 mod cli;
+mod graphics;
 
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
@@ -223,6 +224,8 @@ fn within_adapter_limits(mut config: eframe::WgpuConfiguration) -> eframe::WgpuC
             descriptor
         });
     }
+    #[cfg(windows)]
+    graphics::configure(&mut config);
     config
 }
 

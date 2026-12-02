@@ -1777,6 +1777,7 @@ dependencies = [
  "jolly-roger-office-core",
  "jolly-roger-office-ui",
  "log",
+ "pollster 1.0.1",
  "rfd",
  "tempfile",
  "winresource",
